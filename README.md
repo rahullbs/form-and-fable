@@ -1,19 +1,17 @@
 # Form & Fable storefront
 
-A responsive static product showcase for custom helmet art and T-shirts. The site entry point is `index.html`.
+A responsive static product showcase for custom helmet art and T-shirts. The site entry point is `index.html`; six original art concepts are shown in the opening collection.
+
+## Links
+
+- Public storefront: https://rahullbs.github.io/form-and-fable/
+- Separate workbench page: https://rahullbs.github.io/form-and-fable/admin.html
 
 ## Publish with GitHub Pages
 
-1. Create a GitHub repository and add the contents of this folder to its root. Keep `index.html` and `.github/workflows/pages.yml` at the repository root.
-2. Push the files to the `main` branch.
-3. In the repository, open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**.
-4. Open the **Actions** tab and wait for **Deploy static site to GitHub Pages** to finish. GitHub will show the published address in the workflow run and in **Settings → Pages**.
+The repository deploys from the `main` branch through the workflow in `.github/workflows/pages.yml`. In repository **Settings → Pages**, choose **GitHub Actions** as the source. Later pushes to `main` publish automatically.
 
-Later pushes to `main` publish automatically.
+## Workbench limits
 
-## Product administration
-
-The current admin panel stores products in the browser's local storage. This makes it useful for a single-browser demo, but product updates and uploaded images are not shared with visitors or other devices. The public page also does not have administrator authentication. A shared, secure admin workflow needs an external database and image storage (or a separate private content workflow) before real product data is managed there.
-
-Set the admin's WhatsApp number on each product to route inquiry links directly to them. Without a number, the link opens WhatsApp with the inquiry text and lets the visitor choose a recipient.
+The workbench URL is separate and unlinked from the public storefront, but GitHub Pages serves all files publicly. It does not provide private access to one page. Product edits and uploaded images are stored in the current browser only, so other visitors do not receive those updates. Private admin sign-in and shared live uploads need a backend and image storage.
 
